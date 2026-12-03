@@ -12,9 +12,18 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const post = await getNewsBySlug(params.slug);
   if (!post) return {};
+  const url = `https://premiumqiymetlendirime.az/xeberler/${post.slug}`;
   return {
-    title: post.titleRu,     // default to RU; locale-aware title set client-side
+    title: post.titleRu, // default to RU; locale-aware title set client-side
     description: post.excerptRu,
+    alternates: { canonical: url },
+    openGraph: {
+      title: post.titleRu,
+      description: post.excerptRu,
+      url,
+      type: "article",
+      images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+    },
   };
 }
 

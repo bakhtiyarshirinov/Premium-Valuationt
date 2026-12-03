@@ -365,9 +365,9 @@ export function PropertyEstimator() {
             <DisclaimerShort locale={locale} />
 
             {/* Price range */}
-            <div className="bg-navy-gradient rounded-3xl p-7 md:p-10 text-white">
+            <div className="bg-navy-deep rounded-3xl p-7 md:p-10 text-white">
               <div className="flex items-center justify-between mb-6 flex-wrap gap-2">
-                <p className="text-gold font-semibold tracking-[0.18em] uppercase text-xs">
+                <p className="text-gold font-semibold text-xs">
                   {t.resultTitle}
                 </p>
                 <span className="text-white/40 text-xs">{t.resultNote}</span>

@@ -2,7 +2,6 @@
 
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { useLocale } from "@/components/locale-provider";
-import { SectionReveal } from "@/components/section-reveal";
 import { RequestForm } from "@/components/request-form";
 import { companyInfo } from "@/lib/content";
 
@@ -12,19 +11,16 @@ export function ContactSection() {
   return (
     <section id="contact" className="py-24 md:py-32 bg-offwhite">
       <div className="container">
-        <SectionReveal className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-gold font-semibold tracking-[0.2em] uppercase text-sm mb-3">
-            {t.contact.eyebrow}
-          </p>
+        <div className="max-w-2xl mb-16">
           <h2 className="font-display font-bold text-navy text-3xl md:text-4xl lg:text-5xl">
             {t.contact.title}
           </h2>
           <p className="mt-4 text-muted text-base md:text-lg">{t.contact.subtitle}</p>
-        </SectionReveal>
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-10">
-          <SectionReveal className="lg:col-span-2 flex flex-col gap-6">
-            <div className="rounded-2xl overflow-hidden border border-navy/10 shadow-navy-lg h-64">
+          <div className="lg:col-span-2 flex flex-col gap-6">
+            <div className="rounded-2xl overflow-hidden border border-navy/10 h-64">
               <iframe
                 src={companyInfo.mapEmbedSrc}
                 width="100%"
@@ -79,11 +75,11 @@ export function ContactSection() {
                 </div>
               </div>
             </div>
-          </SectionReveal>
+          </div>
 
-          <SectionReveal delay={0.1} className="lg:col-span-3 bg-white rounded-2xl p-7 md:p-9 border border-navy/5 shadow-navy-lg">
+          <div className="lg:col-span-3 bg-white rounded-2xl p-7 md:p-9 border border-navy/5">
             <RequestForm />
-          </SectionReveal>
+          </div>
         </div>
       </div>
     </section>

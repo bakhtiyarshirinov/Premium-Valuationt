@@ -3,7 +3,6 @@
 import { Crown } from "lucide-react";
 import { useLocale } from "@/components/locale-provider";
 import { TeamAvatar } from "@/components/team-avatar";
-import { SectionReveal, StaggerGroup, StaggerItem } from "@/components/section-reveal";
 
 export function Team() {
   const { t } = useLocale();
@@ -11,20 +10,17 @@ export function Team() {
   return (
     <section className="py-24 md:py-32 bg-white">
       <div className="container">
-        <SectionReveal className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-gold font-semibold tracking-[0.2em] uppercase text-sm mb-3">
-            {t.team.eyebrow}
-          </p>
+        <div className="max-w-2xl mb-16">
           <h2 className="font-display font-bold text-navy text-3xl md:text-4xl lg:text-5xl">
             {t.team.title}
           </h2>
           <p className="mt-4 text-muted text-base md:text-lg">{t.team.subtitle}</p>
-        </SectionReveal>
+        </div>
 
         {/* flex-wrap + justify-center centres the orphaned last row regardless of count */}
-        <StaggerGroup className="flex flex-wrap justify-center gap-7">
+        <div className="flex flex-wrap justify-center gap-7">
           {t.team.members.map((member) => (
-            <StaggerItem
+            <div
               key={member.id}
               className="w-full sm:w-[calc(50%-14px)] lg:w-[calc(25%-21px)]"
             >
@@ -45,9 +41,9 @@ export function Team() {
                   {member.role}
                 </p>
               </div>
-            </StaggerItem>
+            </div>
           ))}
-        </StaggerGroup>
+        </div>
       </div>
     </section>
   );

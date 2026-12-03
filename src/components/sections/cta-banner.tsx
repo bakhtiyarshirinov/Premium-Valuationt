@@ -8,10 +8,8 @@ export function CtaBanner() {
   const { t } = useLocale();
 
   return (
-    <section className="relative bg-navy-gradient py-20 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(201,162,39,0.15),transparent_50%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(201,162,39,0.1),transparent_50%)]" />
-      <div className="container relative z-10 text-center max-w-2xl">
+    <section className="relative bg-navy-deep py-20 border-t border-gold/20">
+      <div className="container relative text-center max-w-2xl">
         <SectionReveal>
           <h2 className="font-display font-bold text-white text-3xl md:text-4xl leading-tight mb-4">
             {t.ctaBanner.title}

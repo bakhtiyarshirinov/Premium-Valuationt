@@ -4,7 +4,6 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { PageHero } from "@/components/page-hero";
 import { NewsCard } from "@/components/news-card";
-import { StaggerGroup, StaggerItem } from "@/components/section-reveal";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { useLocale } from "@/components/locale-provider";
 import { postToArticle, type DbNewsPost } from "@/lib/news-store";
@@ -30,13 +29,11 @@ export function NewsPage({ posts }: { posts: DbNewsPost[] }) {
                 </p>
               </div>
             ) : (
-              <StaggerGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
                 {articles.map((article) => (
-                  <StaggerItem key={article.slug}>
-                    <NewsCard article={article} readMoreLabel={t.newsSection.readMore} />
-                  </StaggerItem>
+                  <NewsCard key={article.slug} article={article} readMoreLabel={t.newsSection.readMore} />
                 ))}
-              </StaggerGroup>
+              </div>
             )}
           </div>
         </section>

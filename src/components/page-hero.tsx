@@ -4,9 +4,8 @@ import { motion } from "framer-motion";
 
 export function PageHero({ title, subtitle }: { title: string; subtitle: string }) {
   return (
-    <section className="relative bg-navy-gradient pt-40 pb-20 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(201,162,39,0.12),transparent_55%)]" />
-      <div className="container relative z-10 text-center">
+    <section className="relative bg-navy-deep pt-40 pb-20">
+      <div className="container relative text-center">
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

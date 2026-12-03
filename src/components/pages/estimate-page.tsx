@@ -3,7 +3,6 @@
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { PageHero } from "@/components/page-hero";
-import { SectionReveal } from "@/components/section-reveal";
 import { PropertyEstimator } from "@/components/property-estimator";
 import { useLocale } from "@/components/locale-provider";
 
@@ -38,19 +37,14 @@ export function EstimatePage() {
 
         <section className="py-24 md:py-32 bg-offwhite">
           <div className="container max-w-3xl">
-            <SectionReveal className="text-center mb-12">
-              <p className="text-gold font-semibold tracking-[0.2em] uppercase text-sm mb-3">
-                {t.sectionEyebrow}
-              </p>
+            <div className="text-center mb-12">
               <h2 className="font-display font-bold text-navy text-3xl md:text-4xl">
                 {t.sectionTitle}
               </h2>
               <p className="mt-4 text-muted text-base md:text-lg">{t.sectionSubtitle}</p>
-            </SectionReveal>
+            </div>
 
-            <SectionReveal delay={0.1}>
-              <PropertyEstimator />
-            </SectionReveal>
+            <PropertyEstimator />
           </div>
         </section>
       </main>

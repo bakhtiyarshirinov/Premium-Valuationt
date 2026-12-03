@@ -10,14 +10,13 @@ export function NewsCard({ article, readMoreLabel }: { article: NewsArticle; rea
   const { locale } = useLocale();
 
   return (
-    <div className="glass-card rounded-2xl overflow-hidden flex flex-col h-full hover:shadow-gold transition-all duration-300">
+    <div className="glass-card rounded-2xl overflow-hidden flex flex-col h-full hover:-translate-y-0.5 transition-transform duration-200">
       {/* placeholder cover — replace with real article image later */}
-      <div className="h-44 bg-navy-gradient relative flex items-center justify-center">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,rgba(201,162,39,0.25),transparent_60%)]" />
-        <Newspaper size={36} className="text-gold relative z-10" />
+      <div className="h-44 bg-navy-deep flex items-center justify-center">
+        <Newspaper size={36} className="text-gold" />
       </div>
       <div className="p-6 flex flex-col flex-1">
-        <span className="text-xs font-semibold text-gold uppercase tracking-wide">
+        <span className="text-xs font-semibold text-gold">
           {formatDate(article.date, locale)}
         </span>
         <h3 className="font-display text-lg font-semibold text-navy mt-2 mb-3">

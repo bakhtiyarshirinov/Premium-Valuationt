@@ -28,7 +28,7 @@ export function TeamAvatar({ member }: { member: TeamMember }) {
 
   return (
     <div
-      className={`bg-navy-gradient flex items-center justify-center ${ringClasses}`}
+      className={`bg-navy-deep flex items-center justify-center ${ringClasses}`}
     >
       <span className="text-gold font-display font-bold text-xl select-none">
         {getInitials(member.name)}
